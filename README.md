@@ -9,3 +9,23 @@
 </p>
 
 <!--END_SECTION:badges-->
+
+### 📜 Professional Certificates
+
+| Certificate | Issuer | Date | Credential |
+|---|---|---|---|
+| **Google AI Professional Certificate** (8 courses) | Google · Coursera | Dec 2026 | [Verify](https://coursera.org/verify/professional-cert/J8NE9UULERF5) · [PDF](certificates/Google-AI-Professional-Certificate.pdf) |
+
+<details>
+<summary>Courses included</summary>
+
+1. AI Fundamentals
+2. AI for Brainstorming and Planning
+3. AI for Research and Insights
+4. AI for Writing and Communicating
+5. AI for Content Creation
+6. AI for Data Analysis
+7. AI for App Building
+8. AI for App Deployment
+
+</details>
